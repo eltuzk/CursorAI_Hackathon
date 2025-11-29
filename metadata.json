@@ -1,0 +1,5 @@
+{
+  "name": "SmartPrep AI",
+  "description": "An intelligent adaptive learning platform featuring AI-generated quizzes, interactive knowledge maps, and personalized learning paths powered by Gemini.",
+  "requestFramePermissions": []
+}
