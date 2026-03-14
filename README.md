@@ -1,1 +1,1 @@
-# CursorAI_Hackathon
+# CursorAI_Hackathon at VNG 
